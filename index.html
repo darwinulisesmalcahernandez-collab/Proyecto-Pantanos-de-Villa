@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protejamos Los Pantanos de Villa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    .logo{
+    width:150px;
+    height:auto;
+    margin-bottom:20px;
+    border-radius:50%;
+    background:white;
+    padding:10px;
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f8f4;
+    color:#222;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('imagenes/portada 1.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero{
+    animation: aparecer 2s ease;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1f5f3f;
+    transform:scale(1.05);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#14532d;
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#14532d;
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+.lista li{
+    margin:10px 0;
+}
+.info-img{
+    width:35%;
+    height:auto;
+    display:block;
+    margin:auto;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+footer{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.autores{
+    margin-top:15px;
+    line-height:1.8;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+
+
+<h1> Protejamos Los Pantanos de Villa</h1>
+
+<p>I.E. Divino Maestro</p>
+
+<p>Propuesta de uso sostenible de un Área Natural Protegida</p>
+
+<a href="#proyecto" class="btn">Explorar Proyecto</a>
+
+</div>
+</header>
+
+<nav>
+<a href="#proyecto">Proyecto</a>
+<a href="#problema">Problema</a>
+<a href="#solucion">Solución</a>
+<a href="#galeria">Galería</a>
+<a href="#equipo">Equipo</a>
+</nav>
+
+<section id="proyecto">
+<h2>Área Natural Protegida</h2>
+<p>
+Los Pantanos de Villa constituyen uno de los humedales más importantes del Perú.
+Este ecosistema alberga numerosas especies de aves residentes y migratorias,
+además de contribuir al equilibrio ambiental de la ciudad de Lima.
+</p>
+
+</section>
+<section id="ubicacion">
+
+<h2> Ubicación</h2>
+
+<div class="card">
+
+<img src="imagenes/ubicacion.jpg" alt="Ubicación de Los Pantanos de Villa" class="info-img">
+
+<p>
+El Refugio de Vida Silvestre Los Pantanos de Villa se encuentra en el distrito de
+Chorrillos, al sur de la ciudad de Lima. Constituye el humedal más importante de la
+capital y uno de los ecosistemas costeros más valiosos del Perú.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="mapa">
+
+<h2>Mapa de Ubicación</h2>
+
+<div class="card">
+
+<img src="imagenes/mapa.jpg" alt="Mapa de Los Pantanos de Villa" class="info-img">
+
+<p>
+Los Pantanos de Villa se ubican cerca del litoral del océano Pacífico y forman parte
+de un ecosistema de humedales que sirve de refugio para numerosas especies de flora y fauna.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="fauna">
+
+<h2>Fauna</h2>
+
+<div class="card">
+
+<img src="imagenes/fauna.jpg" alt="Fauna de Los Pantanos de Villa" class="info-img">
+
+<p>
+Este refugio alberga más de 200 especies de aves entre residentes y migratorias.
+También habitan peces, anfibios, reptiles e insectos que forman parte del equilibrio
+ecológico del humedal.
+
+<br><br>
+
+Entre las especies más representativas destacan:
+<ul class="lista">
+<li>Garza blanca.</li>
+<li>Pelícano peruano.</li>
+<li>Pato colorado.</li>
+<li>Halcón peregrino.</li>
+<li>Zambullidor.</li>
+</ul>
+
+</p>
+
+</div>
+
+</section>
+
+
+<section id="flora">
+
+<h2>Flora</h2>
+
+<div class="card">
+
+<img src="imagenes/flora.png" alt="Flora de Los Pantanos de Villa" class="info-img">
+
+<p>
+La vegetación de Los Pantanos de Villa está adaptada a los humedales costeros.
+Las plantas cumplen una función importante al brindar alimento, refugio y protección
+a numerosas especies de animales.
+
+<br><br>
+
+Las especies vegetales más representativas son:
+<ul class="lista">
+<li>Totora.</li>
+<li>Junco.</li>
+<li>Carrizo.</li>
+<li>Grama salada.</li>
+</p>
+
+</div>
+
+</section>
+
+<div class="card">
+<p><strong>Tipo de ANP:</strong> Nacional</p>
+<br>
+<p>
+El Refugio de Vida Silvestre Los Pantanos de Villa es uno de los ecosistemas más importantes de Lima.
+Alberga numerosas especies de aves migratorias, flora y fauna que requieren protección y conservación.
+</p>
+</div>
+</section>
+
+<section id="problema">
+<h2>Problema Identificado</h2>
+
+<div class="card">
+<p>
+La contaminación por residuos sólidos, la falta de conciencia ambiental y algunas actividades humanas
+afectan el hábitat natural de las especies que viven en el refugio.
+</p>
+</div>
+</section>
+<section id="solucion">
+    <h2>Propuesta de Solución Sostenible</h2>
+
+    <div class="card">
+        <p>
+            Como estudiantes proponemos la creación de una página web educativa para promover la conservación de Los Pantanos de Villa.
+        </p>
+
+        <br>
+
+        <ul class="lista">
+            <li>Difundir información sobre la biodiversidad del refugio.</li>
+            <li>Promover campañas de reciclaje y limpieza.</li>
+            <li>Fomentar el turismo responsable.</li>
+            <li>Publicar recomendaciones ambientales.</li>
+            <li>Crear conciencia sobre la importancia de proteger las áreas naturales protegidas.</li>
+        </ul>
+
+        <br>
+
+        <p><strong>Actores involucrados:</strong></p>
+
+        <ul class="lista">
+            <li>Estudiantes</li>
+            <li>Docentes</li>
+            <li>SERNANP</li>
+            <li>Municipalidad</li>
+            <li>Comunidad local</li>
+            <li>Visitantes y turistas</li>
+        </ul>
+
+    </div>
+</section>
+
+
+<section id="beneficios">
+    <h2>Beneficios Esperados</h2>
+
+    <div class="card">
+
+        <h3>Ambientales</h3>
+        <ul class="lista">
+            <li>Contribuir a la conservación del humedal y su biodiversidad.</li>
+            <li>Promover prácticas responsables que reduzcan el impacto ambiental.</li>
+        </ul>
+
+        <h3>Educativos</h3>
+        <ul class="lista">
+            <li>Facilitar el acceso a información confiable sobre Los Pantanos de Villa.</li>
+            <li>Fortalecer la educación ambiental de estudiantes y visitantes.</li>
+        </ul>
+
+        <h3>Sociales</h3>
+        <ul class="lista">
+            <li>Fomentar la participación ciudadana en acciones de conservación.</li>
+            <li>Crear una cultura de respeto y valoración de las áreas naturales protegidas.</li>
+        </ul>
+
+    </div>
+</section>
+
+
+<h2>Información Complementaria</h2>
+
+<div class="card">
+
+<h3>Importancia de Los Pantanos de Villa</h3>
+
+<p>
+Los Pantanos de Villa constituyen uno de los humedales más importantes del Perú.
+Albergan numerosas especies de aves migratorias y residentes, además de contribuir
+a la conservación de la biodiversidad y al equilibrio ambiental.
+</p>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h3>¿Qué Podemos Hacer Como Estudiantes?</h3>
+
+<p>
+Como estudiantes podemos contribuir a la conservación del medio ambiente promoviendo
+el reciclaje, participando en campañas de limpieza, difundiendo información ambiental
+y fomentando el respeto por las áreas naturales protegidas.
+</p>
+
+</div>
+
+</section>
+<section>
+
+<h2>Recursos Educativos</h2>
+
+<div class="card">
+
+<h3>Música Ambiental</h3>
+
+<audio controls>
+    <source src="audio/Bosque.mp3" type="audio/mpeg">
+</audio>
+
+<p>
+Música inspirada en la naturaleza y la conservación ambiental.
+</p>
+
+</div>
+
+</section>
+<section id="galeria">
+<h2>Galería Referencial</h2>
+
+<div class="galeria">
+
+<img src="imagenes/ave 1.jpg">
+
+<img src="imagenes/ave2.jpg">
+
+<img src="imagenes/pantano 1.jpg">
+
+<img src="imagenes/ave 3.jpg">
+
+<img src="imagenes/humedal 1.jpg">
+
+<img src="imagenes/humedal 2.jpg">
+
+<img src="imagenes/pantano 2.jpg">
+
+<img src="imagenes/pato.jpg">
+
+</div>
+</section>
+
+<section id="equipo">
+<h2>Equipo de Trabajo</h2>
+
+<div class="card">
+
+<p><strong>Institución Educativa:</strong> I.E. Divino Maestro</p>
+
+<div class="autores">
+<p>Darwin Ulises Malca Hernandez</p>
+<p>Isaac David Bances Pardo</p>
+<p>Josué Ángel Rojas Vela</p>
+<p>Jander Sajami Guzmán</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+
+<h3>Proyecto Educativo Ambiental 2026</h3>
+
+<p>
+Conservar la naturaleza es responsabilidad de todos.
+</p>
+
+</footer>
+
+</body>
+</html>
+```
